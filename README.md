@@ -2,6 +2,8 @@
 
 ## Présentation
 
+<img width="1536" height="1024" alt="architecture-aws-client-vpn" src="https://github.com/user-attachments/assets/85c1182d-d0cf-4f0d-b7fc-5a38e470a062" />
+
 Ce projet présente le déploiement d'une solution d'accès distant sécurisée basée sur AWS Client VPN et une infrastructure PKI EasyRSA.
 
 L'objectif est de permettre à des utilisateurs distants d'accéder à des ressources hébergées dans un sous-réseau privé AWS tout en garantissant un niveau élevé de sécurité grâce à l'authentification par certificats.
